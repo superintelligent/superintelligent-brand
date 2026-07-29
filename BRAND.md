@@ -11,11 +11,13 @@
 
 ---
 
-# Part 0: Maturity Maps is off limits
+# Part 0: The Maturity Maps semantic colors are off limits
 
-**Everything under `super-website/src/app/maps/` is out of scope.** Maturity Maps is a standalone product. Its colors were chosen deliberately, they carry meaning, and no marketing reconciliation touches them.
+**What is protected under `super-website/src/app/maps/` is the MEANING-CARRYING color system**: the five-stop score band ramp, the interpolation between its anchors, the PDF report surface constants, and the celebration set. Those were chosen deliberately, they carry meaning, and no marketing reconciliation touches them.
 
-This section exists because the colors look like drift and are not. Anyone auditing besuper.ai will find rose, amber, emerald, and violet outside the marketing palette and reach for a find-and-replace. Do not.
+**The page ground is NOT protected.** Ryan's ruling, 2026-07-29: Maps runs on the marketing ground (`#1A1D24` as of v1.0.1) like the rest of the site. When the marketing ground changes, Maps' ground follows; the band ramp does not move.
+
+This section exists because the semantic colors look like drift and are not. Anyone auditing besuper.ai will find rose, amber, emerald, and violet outside the marketing palette and reach for a find-and-replace. Do not.
 
 ## The score scale (semantic, five stops)
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 — 2026-07-29
+
+Boundary correction, no token value changes. The Maturity Maps exclusion
+was scoped too wide: what is protected is the SEMANTIC color system (the
+five-stop score band ramp, the PDF report surface, the celebration set),
+not the page ground. Ryan's ruling: Maps runs on the marketing ground
+(`#1A1D24`) and follows it when it changes; only the band ramp is
+untouchable. BRAND.md Part 0 and `tokens.json.outOfScope` updated to
+match. Nothing breaks: no consumer reads the old wording mechanically.
+
 ## 1.0.0 — 2026-07-29
 
 First extraction. Derived from the running code at register.besuper.ai (`enterpriseclaw-landing`): 708 lines of `globals.css`, `layout.tsx`, and 55 marketing components. Nothing in this release is aspirational.
