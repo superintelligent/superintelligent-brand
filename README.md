@@ -8,7 +8,7 @@ If you are about to make anything a customer will see that is not the training p
 
 ## Why this exists as its own repo
 
-Before this, the brand lived in `enterpriseclaw-landing/brand/`, inside one of the three things it governs. That folder had subdirectories literally named `from-sales-deck`, `from-website`, `from-training-platform`. Those names are the diagnosis: everything was a copy, and copies drift.
+Creating a single source of truth for brand consistency across new marketing assets 
 
 The measured result of that arrangement, as of 2026-07-29:
 
