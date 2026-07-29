@@ -31,6 +31,7 @@ None of that was carelessness. It is what copies do.
 | `BRAND.md` | The system. Rules, rationale, and what is out of scope. | Humans and agents, before designing anything |
 | `tokens.css` | Custom properties and primitives | Next.js apps, deck HTML |
 | `tokens.json` | The same values, parseable | PDF generators, Python, docx/xlsx builds, anything not CSS |
+| `assets/` | Logos, icon marks, the mascot robot, the nine agent robot heads (see `assets/README.md`) | Anything that places a logo or robot |
 
 `tokens.json` matters more than it looks. Half of what gets made here is not a web page: exported PDFs, client reports, LinkedIn banners, spreadsheets. Those need the values in a form a Python or Node script can read, and without it people retype hexes from memory. That is how drift starts.
 
@@ -38,7 +39,7 @@ None of that was carelessness. It is what copies do.
 
 ---
 
-## Current state (v1.0.0)
+## Current state
 
 The three consumers do not yet import `tokens.css` directly; each still declares its own values, which were verified equal to this repo's at extraction (see `CHANGELOG.md`). Mass-rewiring correct literals to `var()` references was considered and deliberately deferred: high touch count, real visual risk, no drift benefit while the weekly report runs. New code should reference tokens; existing correct literals get rewired opportunistically when a file is touched anyway.
 
@@ -106,4 +107,4 @@ Four steps, in order. Skipping any of them is how the last three years happened.
 Two things this repo does not govern, and must never be changed to match it:
 
 - **The training platform** (`training-platform`, `tp-wt`). Its own design system.
-- **Maturity Maps** (`super-website/src/app/maps/**`). Standalone product. Its colors carry meaning: `#FB7185` significantly behind, `#FBBF24` behind, `#5BC4C4` on track, `#34D399` ahead, `#A78BFA` significantly ahead. They interpolate, so moving one shifts every reading near it, including in reports already delivered.
+- **The Maturity Maps semantic colors** (`super-website/src/app/maps/**`). Its score colors carry meaning: `#FB7185` significantly behind, `#FBBF24` behind, `#5BC4C4` on track, `#34D399` ahead, `#A78BFA` significantly ahead. They interpolate, so moving one shifts every reading near it, including in reports already delivered. The Maps page ground is the one exception: it follows the marketing ground (Ryan, 2026-07-29). See `BRAND.md` Part 0.

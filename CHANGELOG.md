@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.1.0 — 2026-07-29
+
+Assets arrive, and one color is promoted to a token.
+
+- **`assets/logos/`**: the full lockup (dark and light grounds), the
+  high-res white master, the square icon marks, and the AI Daily Brief
+  logo. Inventory across all three consumers found every copy
+  byte-identical, so this is a centralization, not a reconciliation.
+  (`si-icon-on-dark.png` in two repos is the same file as
+  `icon-on-dark.png` under an older name.)
+- **`assets/robots/`**: the mascot robot as a static SVG (the animated
+  component in `enterpriseclaw-landing` stays the interactive source of
+  truth), plus the outline robot head in all nine agent hues and a
+  `currentColor` template. See `assets/README.md` for usage rules.
+- **New token `robot.body` = `#2A7A7A`**: the mascot's body teal,
+  previously an unregistered literal on the register chat widget.
+
 ## 1.0.1 — 2026-07-29
 
 Boundary correction, no token value changes. The Maturity Maps exclusion
