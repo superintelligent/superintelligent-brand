@@ -662,7 +662,7 @@ In order. Items 1 through 3 are prerequisites; porting the system to besuper.ai 
 7. **Close the spacing set** per 4.2.
 8. **Fix the casing violations** in 3.5.
 
-Then, and only then, package tokens plus fonts plus this document as a single dependency that every marketing surface consumes rather than copies. The current `brand/` folder has subdirectories named `from-sales-deck`, `from-website`, `from-training-platform`. Those names are the diagnosis. Copies drift. That is what copies do.
+Then, and only then, package tokens plus fonts plus this document as a single dependency that every marketing surface consumes rather than copies. (Done: this repo is that package, live since 2026-07-29.) The old `brand/` folder had subdirectories named `from-sales-deck`, `from-website`, `from-training-platform` — deleted when this repo replaced them. Those names were the diagnosis. Copies drift. That is what copies do.
 
 ---
 
