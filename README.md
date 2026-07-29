@@ -88,12 +88,12 @@ There is a companion skill, `brand-system`, installed at `~/.claude/skills/brand
 
 ## Changing the brand
 
-Four steps, in order. Skipping any of them is how the last three years happened.
+**This repo is the source of truth. A change starts here** (Ryan's rule, 2026-07-29). Four steps, in order:
 
-1. **Change it in the register site first.** Nothing enters this repo that has not shipped and been looked at. That site is the proof the system works, not a document.
-2. **Port the value here** and bump the version in `tokens.json`.
-3. **Note it in `CHANGELOG.md`**, including what breaks.
-4. **Bring each consumer into line** and check its preview.
+1. **Change the values in this repo**: `tokens.json` and `tokens.css` (and `BRAND.md` if a rule changes), and bump the version in `tokens.json` + `package.json`.
+2. **Note it in `CHANGELOG.md`**, including what breaks.
+3. **Bring each consumer into line**: the register site and besuper.ai each get the change as a PR, and a human looks at the preview before it merges. The decks' `shared/` folder gets the new values; individual decks follow the one-off rule in that project.
+4. **The Monday drift report is the backstop**: it compares every consumer against this repo and flags anything that was missed.
 
 **Two checks before any color change:**
 
