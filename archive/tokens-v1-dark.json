@@ -1,0 +1,403 @@
+{
+  "$schema": "./tokens.schema.json",
+  "version": "1.1.0",
+  "generated": "2026-07-29",
+  "source": "register.besuper.ai (enterpriseclaw-landing)",
+  "scope": "Marketing surfaces only. Excludes the training platform and Maturity Maps.",
+  "identity": {
+    "teal": {
+      "hex": "#5BC4C4",
+      "rgb": [
+        91,
+        196,
+        196
+      ],
+      "means": "Executive Catch-Up. The house color."
+    },
+    "gold": {
+      "hex": "#E8B64D",
+      "rgb": [
+        232,
+        182,
+        77
+      ],
+      "means": "Executive Agent Leadership."
+    },
+    "bundle": {
+      "hex": "#D8C58E",
+      "rgb": [
+        216,
+        197,
+        142
+      ],
+      "means": "Both programs."
+    }
+  },
+  "teal": {
+    "rest": {
+      "hex": "#5BC4C4",
+      "rgb": [
+        91,
+        196,
+        196
+      ]
+    },
+    "hover": {
+      "hex": "#4AB3B3",
+      "rgb": [
+        74,
+        179,
+        179
+      ],
+      "note": "Hover and pressed only. Never a resting color."
+    },
+    "deep": {
+      "hex": "#1A5F5F",
+      "rgb": [
+        26,
+        95,
+        95
+      ],
+      "note": "Gradient floor, seal and core bottom stop."
+    },
+    "retired": [
+      "#3A9D9D",
+      "#0D3D3D",
+      "#6DD0D0",
+      "#4AABAB",
+      "#2A7A7A",
+      "#0F1119"
+    ]
+  },
+  "neutral": {
+    "bg": {
+      "hex": "#1A1D24",
+      "rgb": [
+        26,
+        29,
+        36
+      ],
+      "role": "Page ground. All fades terminate here at alpha 0."
+    },
+    "surface": {
+      "hex": "#14181F",
+      "rgb": [
+        20,
+        24,
+        31
+      ],
+      "role": "Tinted card base"
+    },
+    "cardTop": {
+      "hex": "#262A35",
+      "rgb": [
+        38,
+        42,
+        53
+      ],
+      "role": "Card core gradient, top stop"
+    },
+    "cardBottom": {
+      "hex": "#21242E",
+      "rgb": [
+        33,
+        36,
+        46
+      ],
+      "role": "Card core gradient, bottom stop"
+    },
+    "cardFlat": {
+      "hex": "#23272F",
+      "rgb": [
+        35,
+        39,
+        47
+      ],
+      "role": "Untinted card fill"
+    }
+  },
+  "ink": {
+    "onTeal": {
+      "hex": "#050507",
+      "rgb": [
+        5,
+        5,
+        7
+      ],
+      "note": "Never a background."
+    },
+    "onGold": {
+      "hex": "#3A2A08",
+      "rgb": [
+        58,
+        42,
+        8
+      ]
+    },
+    "onTealGradient": {
+      "hex": "#071615",
+      "rgb": [
+        7,
+        22,
+        21
+      ]
+    }
+  },
+  "gradient": {
+    "ctaTeal": "linear-gradient(to bottom, #6FD3D3, #2A9D9D)",
+    "headlineFade": "linear-gradient(to bottom, #FFFFFF, rgba(255, 255, 255, 0.6))",
+    "foilGold": "linear-gradient(120deg, #E6BF58, #F8ECC0 22%, #C8961E 48%, #F4E199 72%, #D9A520)",
+    "foilTeal": "linear-gradient(120deg, #4FBCBC, #CDEEEE 22%, #2A8F8F 48%, #86DADA 72%, #3EA8A8)",
+    "foilSilver": "linear-gradient(120deg, #B9BEC4, #EEF1F4 24%, #9AA0A6 50%, #E2E6EA 74%, #B0B6BC)"
+  },
+  "agentHues": {
+    "note": "Strokes 34-55% opacity, washes <=30%, borders 35%. Never full strength on a marketing surface.",
+    "values": [
+      {
+        "hex": "#EDE9FE",
+        "name": "violet palest"
+      },
+      {
+        "hex": "#C4B5FD",
+        "name": "violet light"
+      },
+      {
+        "hex": "#A78BFA",
+        "name": "violet mid"
+      },
+      {
+        "hex": "#E3F3F2",
+        "name": "teal palest"
+      },
+      {
+        "hex": "#5DCAA5",
+        "name": "mint"
+      },
+      {
+        "hex": "#10B981",
+        "name": "emerald"
+      },
+      {
+        "hex": "#F59E0B",
+        "name": "amber"
+      },
+      {
+        "hex": "#F4E199",
+        "name": "pale gold"
+      },
+      {
+        "hex": "#7C3AED",
+        "name": "violet base"
+      }
+    ]
+  },
+  "background": {
+    "note": "Four layers. See BRAND.md Part 4.",
+    "ground": "#1A1D24",
+    "ambient": [
+      {
+        "hue": "teal.rest",
+        "opacity": 0.3,
+        "blur": 120,
+        "pos": "top -10% left -10%",
+        "size": "50% x 50%"
+      },
+      {
+        "hue": "#3A9D9D",
+        "opacity": 0.25,
+        "blur": 120,
+        "pos": "bottom -10% right -10%",
+        "size": "60% x 60%"
+      },
+      {
+        "hue": "teal.deep",
+        "opacity": 0.2,
+        "blur": 100,
+        "pos": "top 40% left 40%",
+        "size": "30% x 30%"
+      }
+    ],
+    "wash": {
+      "alphaCeiling": 0.11,
+      "terminatesAt": "rgba(26,29,36,0)",
+      "tealTop": "radial-gradient(80% 50% at 20% 0%, rgba(91,196,196,0.10) 0%, rgba(26,29,36,0) 60%)",
+      "goldTop": "radial-gradient(70% 44% at 50% 0%, rgba(232,182,77,0.09) 0%, rgba(26,29,36,0) 65%)",
+      "tealBottom": "radial-gradient(70% 45% at 50% 100%, rgba(91,196,196,0.08) 0%, rgba(26,29,36,0) 60%)"
+    },
+    "heroTexture": {
+      "grid": "72px, rgba(255,255,255,0.03)",
+      "mask": "radial-gradient(ellipse 82% 74% at 50% 46%, black 0%, transparent 82%)"
+    }
+  },
+  "border": {
+    "seam": "rgba(255,255,255,0.05)",
+    "structure": "rgba(255,255,255,0.08)",
+    "card": "rgba(255,255,255,0.10)",
+    "ghost": "rgba(255,255,255,0.12)",
+    "control": "rgba(255,255,255,0.15)",
+    "hoverOnly": [
+      "rgba(255,255,255,0.25)",
+      "rgba(255,255,255,0.30)"
+    ],
+    "accentAlpha": {
+      "quiet": 0.26,
+      "rest": 0.3,
+      "active": 0.42,
+      "feature": 0.52
+    }
+  },
+  "type": {
+    "family": "Stabil Grotesk",
+    "weights": {
+      "loaded": [
+        300,
+        400,
+        500,
+        700
+      ],
+      "unused": [
+        300
+      ],
+      "missing": [
+        600
+      ],
+      "warning": "There is no 600 face. font-weight:600 resolves to 700. Use 700 and mean it."
+    },
+    "scale": {
+      "eyebrow": {
+        "px": 12,
+        "rem": 0.75,
+        "weight": 700,
+        "tracking": "0.18em",
+        "transform": "uppercase"
+      },
+      "bodySm": {
+        "px": 14,
+        "rem": 0.875,
+        "weight": 400,
+        "leading": "relaxed"
+      },
+      "bodyCard": {
+        "px": 15,
+        "rem": 0.9375,
+        "weight": 400,
+        "leading": "relaxed",
+        "role": "body inside a bordered surface"
+      },
+      "body": {
+        "px": 16,
+        "rem": 1,
+        "weight": 400,
+        "leading": "relaxed"
+      },
+      "bodyLg": {
+        "px": 17,
+        "rem": 1.0625,
+        "weight": 400,
+        "leading": "relaxed",
+        "role": "md: step of bodyCard"
+      },
+      "title3": {
+        "px": 20,
+        "rem": 1.25,
+        "weight": 700,
+        "tracking": "tight",
+        "leading": "snug"
+      },
+      "title2": {
+        "px": 24,
+        "rem": 1.5,
+        "weight": 700,
+        "tracking": "tight",
+        "leading": "snug"
+      },
+      "lead": {
+        "responsive": "1.125rem / 1.25rem",
+        "weight": 400,
+        "leading": "relaxed"
+      },
+      "display": {
+        "responsive": "text-4xl md:text-6xl lg:text-7xl",
+        "weight": 700,
+        "tracking": "-0.02em",
+        "leading": 0.98,
+        "treatment": "headlineFade"
+      },
+      "hero": {
+        "responsive": "clamp(2.4rem, 7vw, 6.75rem)",
+        "weight": 700,
+        "tracking": "-0.035em",
+        "leading": 0.92
+      }
+    },
+    "retired": [
+      "9px",
+      "13px",
+      "14px (use bodySm)",
+      "1.4rem (lab artifact)"
+    ]
+  },
+  "space": {
+    "eyebrowToH2": "1.25rem",
+    "h2ToLead": "1.5rem",
+    "leadToContent": "4rem",
+    "withinGroup": [
+      "0.5rem",
+      "0.75rem"
+    ],
+    "betweenBlocks": "1.25rem",
+    "editorialColumns": "3rem",
+    "sectionPad": {
+      "base": "6rem",
+      "md": "8rem"
+    },
+    "measure": "80rem"
+  },
+  "radius": {
+    "pill": "9999px",
+    "shell": "1.75rem",
+    "core": "1.375rem",
+    "tier": "1.5rem",
+    "tile": "1rem",
+    "note": "Every CTA is a pill. No exceptions."
+  },
+  "motion": {
+    "ease": "cubic-bezier(0.32, 0.72, 0, 1)",
+    "reveal": "0.8s",
+    "card": "0.6s",
+    "press": "0.5s",
+    "cardLift": "-4px",
+    "stagger": "90ms",
+    "foilPace": "6s",
+    "rule": "Every animation must be guarded for prefers-reduced-motion, including hover motion."
+  },
+  "outOfScope": {
+    "trainingPlatform": {
+      "paths": [
+        "training-platform/**",
+        "tp-wt/**"
+      ],
+      "reason": "Separate product with its own design system."
+    },
+    "maturityMaps": {
+      "paths": [
+        "super-website/src/app/maps/**"
+      ],
+      "reason": "Standalone product. Its SEMANTIC colors (score band ramp, report surface, celebration set) are protected. The page ground is NOT protected: Maps runs on the marketing ground and follows it (Ryan, 2026-07-29). See BRAND.md Part 0.",
+      "protectedColors": {
+        "#FB7185": "significantly behind",
+        "#FBBF24": "behind",
+        "#5BC4C4": "on track",
+        "#34D399": "ahead",
+        "#A78BFA": "significantly ahead"
+      },
+      "warning": "#5BC4C4 and #A78BFA are shared with marketing. Any change to those must be checked against this ramp first."
+    }
+  },
+  "robot": {
+    "body": {
+      "hex": "#2A7A7A",
+      "note": "Mascot robot body teal. Previously unregistered; promoted 2026-07-29. Mechanical parts are fixed slate (#CBD5E1 / #475569 / #334155), chest dots #4ADE80."
+    }
+  }
+}

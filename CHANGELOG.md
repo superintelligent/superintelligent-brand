@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.0.0 — 2026-12-03
+
+The paper brand. A breaking change: every value is new.
+
+- **Ground:** charcoal `#1A1D24` and the blurred teal blobs are gone. The page is paper `#f6f6f1` with ink `#161616` text; one ink band is the dark moment.
+- **Accent:** teal as the house color is gone. The accent is ONE pastel the viewer picks (Lilac default, Sky, Mint, Pink, Yellow). Text on it is ink; it is never a text color.
+- **Programs:** Catch-Up is violet, the AI Champions Bootcamp blue, Agent Leadership orange (was teal / none / gold). Fixed for every viewer.
+- **Sets:** six hues (blue, violet, green, orange, red, yellow) replace the nine agent hues.
+- **Type:** Inter and Inter Tight replace Stabil Grotesk. Headlines are Inter Tight 800, tight tracking, two sizes. No gradient or foil text.
+- **Shape:** 6px controls, 10px cards, 1.5px ink outlines; flat. CTAs are no longer pills.
+- **Assets:** new `logo-full-ink.png` for paper; new paper agent heads in `assets/robots/`. The teal robots moved to `assets/retired-v1-dark-robots/`.
+- **Archive:** v1 rules and values kept in `archive/` so old values can be recognized.
+
+**What breaks:** anything reading `identity.teal`, `identity.gold`, `teal.*`, `agentHues`, `background`, `gradient` or `robot.body` from `tokens.json`. Those keys are gone; read `archive/tokens-v1-dark.json` only to recognize old values.
+
+Source: the live code (besuper.ai and register.besuper.ai, live 2026-11-12) and the training platform's `DESIGN.md` sections 1 and 2.
+
 ## 1.1.0 — 2026-07-29
 
 Assets arrive, and one color is promoted to a token.
