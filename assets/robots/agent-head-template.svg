@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 48" width="44" height="48" fill="var(--robot-fill, currentColor)" stroke="var(--robot-edge, #161616)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 8.4V14" fill="none"/>
+  <circle cx="22" cy="6" r="2.6"/>
+  <path d="M15 14H29A11 11 0 0 1 40 25V34A6 6 0 0 1 34 40H10A6 6 0 0 1 4 34V25A11 11 0 0 1 15 14Z"/>
+  <g fill="var(--robot-eye, #ffffff)" stroke-width="1.4">
+    <circle cx="16.5" cy="27.5" r="3.1"/>
+    <circle cx="27.5" cy="27.5" r="3.1"/>
+  </g>
+</svg>

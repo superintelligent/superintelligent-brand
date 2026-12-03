@@ -6,21 +6,11 @@ If you are about to make anything a customer will see that is not the training p
 
 ---
 
-## Why this exists as its own repo
+## The brand today: paper (v2.0.0)
 
-Creating a single source of truth for brand consistency across new marketing assets 
+Warm paper, near-black ink, ONE pastel accent the viewer picks from five, Inter and Inter Tight. Live on besuper.ai and register.besuper.ai since 2026-11-12 and on the training platform since 2026-11-09. The v1 dark brand (charcoal, teal and gold, Stabil Grotesk) is retired; its files are kept in `archive/` for reference only.
 
-The measured result of that arrangement, as of 2026-07-29:
-
-- Three repos ran the same forked `globals.css`, diverged on two token values, and nobody knew
-- Gold existed at two different hex values, one object literal declared both
-- `font-semibold` and `font-bold` rendered identically because no 600 face was ever loaded
-- The decks carried a header saying "keep in sync with the production app," dated three months stale
-- Roughly 40 CSS rules were dead, copied forward at each fork
-
-None of that was carelessness. It is what copies do.
-
-**This repo is consumed, never copied.** If you find yourself pasting a value out of here into another repo, stop. Read it from here instead.
+This repo exists so every surface (both websites, decks, invoices, emails, ads, images) reads one set of values instead of a copy. **This repo is consumed, never copied.** If you find yourself pasting a value out of here into another repo, stop. Read it from here instead.
 
 ---
 
@@ -31,19 +21,18 @@ None of that was carelessness. It is what copies do.
 | `BRAND.md` | The system. Rules, rationale, and what is out of scope. | Humans and agents, before designing anything |
 | `tokens.css` | Custom properties and primitives | Next.js apps, deck HTML |
 | `tokens.json` | The same values, parseable | PDF generators, Python, docx/xlsx builds, anything not CSS |
-| `assets/` | Logos, icon marks, the mascot robot, the nine agent robot heads (see `assets/README.md`) | Anything that places a logo or robot |
+| `assets/` | Logos and the paper agent heads (see `assets/README.md`) | Anything that places a logo or robot |
+| `archive/` | The retired v1 dark brand (rules and values) | Nobody, except to recognize an old value |
 
 `tokens.json` matters more than it looks. Half of what gets made here is not a web page: exported PDFs, client reports, LinkedIn banners, spreadsheets. Those need the values in a form a Python or Node script can read, and without it people retype hexes from memory. That is how drift starts.
 
-**Fonts are deliberately NOT in this repo.** This repo is public and Stabil Grotesk is a commercially licensed typeface; its files must not be publicly redistributed. The four `.otf` faces live inside each consumer that renders text (`enterpriseclaw-landing/src/fonts/`, `decks/shared/fonts/`). They essentially never change, so they are the least drift-prone part of the system.
+**Fonts.** Inter and Inter Tight are free (SIL Open Font License) on Google Fonts; load them from there or with `next/font/google`. Nothing to license.
 
 ---
 
 ## Current state
 
-The three consumers do not yet import `tokens.css` directly; each still declares its own values, which were verified equal to this repo's at extraction (see `CHANGELOG.md`). Mass-rewiring correct literals to `var()` references was considered and deliberately deferred: high touch count, real visual risk, no drift benefit while the weekly report runs. New code should reference tokens; existing correct literals get rewired opportunistically when a file is touched anyway.
-
-A weekly scheduled drift report compares all three consumers against this repo and reports any divergence.
+besuper.ai is the reference implementation (the "PAPER BRAND" block of its `src/app/globals.css`); register.besuper.ai shares `src/components/paper/` with it byte for byte. Neither imports `tokens.css` yet; both declare the same values, checked against this repo on 2026-12-03. A weekly drift report (`com.ryan.brand-drift-report`) compares the consumers against this repo.
 
 ---
 
@@ -77,7 +66,8 @@ Read `tokens.json`. Never retype a hex.
 ```python
 import json
 brand = json.load(open("tokens.json"))
-teal = brand["identity"]["teal"]["hex"]
+ink = brand["ink"]["ink"]["hex"]
+lilac = brand["accent"]["values"][0]["hex"]
 ```
 
 ### Agents
@@ -97,14 +87,15 @@ There is a companion skill, `brand-system`, installed at `~/.claude/skills/brand
 
 **Two checks before any color change:**
 
-- Does it collide with the Maturity Maps score ramp? `#5BC4C4` and `#A78BFA` are shared. See `BRAND.md` Part 0.
-- Is it actually a conflict, or just a small number? Hex is one of six axes. Material, motion, area, shape, and context all matter more than distance. `BRAND.md` Part 0 has the test.
+- Does it still read with ink text on it, and in both Yellow and Lilac? See `BRAND.md` 2.2.
+- Does a new hue collide with a program hue or a status color? A program hue must never read as a status.
 
 ---
 
 ## Out of scope
 
-Two things this repo does not govern, and must never be changed to match it:
+- **Maturity Maps** (retired 2026-09-24): its semantic score colors stay in the legacy code, untouched, until it is removed.
+- **Internal tools** (`/admin`, the interview builder).
+- **Old collateral** made before 2026-11-12 keeps the dark look until it is remade.
 
-- **The training platform** (`training-platform`, `tp-wt`). Its own design system.
-- **The Maturity Maps semantic colors** (`super-website/src/app/maps/**`). Its score colors carry meaning: `#FB7185` significantly behind, `#FBBF24` behind, `#5BC4C4` on track, `#34D399` ahead, `#A78BFA` significantly ahead. They interpolate, so moving one shifts every reading near it, including in reports already delivered. The Maps page ground is the one exception: it follows the marketing ground (Ryan, 2026-07-29). See `BRAND.md` Part 0.
+The training platform is no longer out of scope in spirit: it wears the same paper brand, and its `DESIGN.md` applies these values to app UI.

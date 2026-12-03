@@ -1,6 +1,6 @@
 {
   "name": "superintelligent-brand",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Single source of truth for Superintelligent marketing design. Consumed, never copied.",
   "license": "UNLICENSED",
   "private": true,
@@ -12,5 +12,5 @@
     "./tokens.json": "./tokens.json",
     "./BRAND.md": "./BRAND.md"
   },
-  "files": ["tokens.css", "tokens.json", "BRAND.md", "assets"]
+  "files": ["tokens.css", "tokens.json", "BRAND.md", "assets", "archive"]
 }
