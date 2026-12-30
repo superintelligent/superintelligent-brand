@@ -22,7 +22,7 @@ The paper agent head: the geometry of the site's `PaperRobot` (viewBox `0 0 44 4
 
 | File | Use |
 |---|---|
-| `agent-head-blue/violet/green/orange/red/yellow.svg` | One head per set hue (`tokens.json` → `hues`). Program heads: violet Catch-Up, blue Bootcamp, orange Agent Leadership. |
+| `agent-head-blue/violet/green/orange/red/yellow.svg` | One head per set hue (`tokens.json` → `hues`). Program heads: violet Professional, blue Bootcamp, orange Advanced. |
 | `agent-head-lilac.svg` | The default accent (for fixed media). |
 | `agent-head-ink.svg` | The head on an accent ground: ink body, paper eyes. |
 | `agent-head-template.svg` | Same geometry reading `--robot-fill`, `--robot-edge`, `--robot-eye`, for inlining where CSS sets the hue (on the web: fill `var(--acc)`, edge `var(--acc-deep)`). |

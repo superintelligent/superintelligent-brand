@@ -1,4 +1,4 @@
-# Superintelligent Brand: the paper brand (v2.0.0)
+# Superintelligent Brand: the paper brand (v2.0.1)
 
 **Status:** live on besuper.ai and register.besuper.ai since 2026-11-12, and on the training platform since 2026-11-09. Written down here on 2026-12-03 from the running code. This is the source of truth for anything a customer sees under the Superintelligent name: websites, decks, PDFs, invoices, emails, ads, social images.
 
@@ -44,9 +44,9 @@ A program's hue is the same for every viewer, whatever accent they picked:
 
 | Program | Hue | fill / soft / strong |
 |---|---|---|
-| Executive Catch-Up | violet | `#8a55d6` / `#eae3f4` / `#5e33a6` |
+| AI & Agents Professional | violet | `#8a55d6` / `#eae3f4` / `#5e33a6` |
 | AI Champions Bootcamp | blue | `#2f6fde` / `#e0e8f5` / `#1f4fa8` |
-| Executive Agent Leadership | orange | `#f08c2e` / `#f8e9da` / `#9a5310` |
+| AI & Agents Advanced | orange | `#f08c2e` / `#f8e9da` / `#9a5310` |
 | Executive Bundle | none of its own | ink and the accent |
 
 `strong` is dark enough to read as text on paper or on the tint. The hue is carried by something already there (a card's edge, a label's text in `strong`, a picture), never by a dot added for it.
