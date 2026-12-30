@@ -6,7 +6,7 @@ If you are about to make anything a customer will see that is not the training p
 
 ---
 
-## The brand today: paper (v2.0.0)
+## The brand today: paper (v2.0.1)
 
 Warm paper, near-black ink, ONE pastel accent the viewer picks from five, Inter and Inter Tight. Live on besuper.ai and register.besuper.ai since 2026-11-12 and on the training platform since 2026-11-09. The v1 dark brand (charcoal, teal and gold, Stabil Grotesk) is retired; its files are kept in `archive/` for reference only.
 

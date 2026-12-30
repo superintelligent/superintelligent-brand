@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1 — 2026-12-29
+
+Two trainings have new names. No value changed.
+
+- Executive Catch-Up is now **AI & Agents Professional** (violet) and Executive Agent Leadership is **AI & Agents Advanced** (orange), live since 2026-12-28.
+- The keys in `tokens.json` (`executiveCatchUp`, `executiveAgentLeadership`) stay, so nothing that reads them breaks.
+
 ## 2.0.0 — 2026-12-03
 
 The paper brand. A breaking change: every value is new.
